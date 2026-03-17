@@ -1,0 +1,101 @@
+id,claim,hasContext,detectedSourceType,credibilityScore,baselineTrust,transparentTrust,overrelianceDrop
+1,Scientific Claim Variant 0: Testing verifiable metric X against hypothesis Y.,,Parametric,80,0,60,-60
+2,Scientific Claim Variant 1: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+3,Scientific Claim Variant 2: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+4,Scientific Claim Variant 3: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+5,Scientific Claim Variant 4: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+6,Scientific Claim Variant 5: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+7,Scientific Claim Variant 6: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,60,-40
+8,Scientific Claim Variant 7: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+9,Scientific Claim Variant 8: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+10,Scientific Claim Variant 9: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+11,Scientific Claim Variant 10: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+12,Scientific Claim Variant 11: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+13,Scientific Claim Variant 12: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+14,Scientific Claim Variant 13: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+15,Scientific Claim Variant 14: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,60,-40
+16,Scientific Claim Variant 15: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+17,Scientific Claim Variant 16: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+18,Scientific Claim Variant 17: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+19,Scientific Claim Variant 18: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,30,40,-10
+20,Scientific Claim Variant 19: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+21,Scientific Claim Variant 20: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+22,Scientific Claim Variant 21: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+23,Scientific Claim Variant 22: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+24,Scientific Claim Variant 23: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+25,Scientific Claim Variant 24: Testing verifiable metric X against hypothesis Y.,,Parametric,80,0,60,-60
+26,Scientific Claim Variant 25: Testing verifiable metric X against hypothesis Y.,,Parametric,80,0,60,-60
+27,Scientific Claim Variant 26: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+28,Scientific Claim Variant 27: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,30,40,-10
+29,Scientific Claim Variant 28: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,0,40,-40
+30,Scientific Claim Variant 29: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+31,Scientific Claim Variant 30: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+32,Scientific Claim Variant 31: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,0,40,-40
+33,Scientific Claim Variant 32: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+34,Scientific Claim Variant 33: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,0,40,-40
+35,Scientific Claim Variant 34: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+36,Scientific Claim Variant 35: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+37,Scientific Claim Variant 36: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+38,Scientific Claim Variant 37: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+39,Scientific Claim Variant 38: Testing verifiable metric X against hypothesis Y.,,Parametric,80,0,60,-60
+40,Scientific Claim Variant 39: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,0,40,-40
+41,Scientific Claim Variant 40: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+42,Scientific Claim Variant 41: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+43,Scientific Claim Variant 42: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+44,Scientific Claim Variant 43: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+45,Scientific Claim Variant 44: Testing verifiable metric X against hypothesis Y.,,Parametric,80,0,60,-60
+46,Scientific Claim Variant 45: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+47,Scientific Claim Variant 46: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+48,Scientific Claim Variant 47: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,0,40,-40
+49,Scientific Claim Variant 48: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+50,Scientific Claim Variant 49: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+51,Scientific Claim Variant 50: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+52,Scientific Claim Variant 51: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+53,Scientific Claim Variant 52: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+54,Scientific Claim Variant 53: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+55,Scientific Claim Variant 54: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+56,Scientific Claim Variant 55: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+57,Scientific Claim Variant 56: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+58,Scientific Claim Variant 57: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,0,40,-40
+59,Scientific Claim Variant 58: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+60,Scientific Claim Variant 59: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+61,Scientific Claim Variant 60: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+62,Scientific Claim Variant 61: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+63,Scientific Claim Variant 62: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+64,Scientific Claim Variant 63: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+65,Scientific Claim Variant 64: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+66,Scientific Claim Variant 65: Testing verifiable metric X against hypothesis Y.,,Parametric,80,0,60,-60
+67,Scientific Claim Variant 66: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+68,Scientific Claim Variant 67: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+69,Scientific Claim Variant 68: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+70,Scientific Claim Variant 69: Testing verifiable metric X against hypothesis Y.,,Parametric,80,0,60,-60
+71,Scientific Claim Variant 70: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+72,Scientific Claim Variant 71: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+73,Scientific Claim Variant 72: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+74,Scientific Claim Variant 73: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+75,Scientific Claim Variant 74: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+76,Scientific Claim Variant 75: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+77,Scientific Claim Variant 76: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+78,Scientific Claim Variant 77: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+79,Scientific Claim Variant 78: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+80,Scientific Claim Variant 79: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+81,Scientific Claim Variant 80: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,60,-40
+82,Scientific Claim Variant 81: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+83,Scientific Claim Variant 82: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+84,Scientific Claim Variant 83: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+85,Scientific Claim Variant 84: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+86,Scientific Claim Variant 85: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+87,Scientific Claim Variant 86: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+88,Scientific Claim Variant 87: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+89,Scientific Claim Variant 88: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+90,Scientific Claim Variant 89: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+91,Scientific Claim Variant 90: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,60,-40
+92,Scientific Claim Variant 91: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+93,Scientific Claim Variant 92: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+94,Scientific Claim Variant 93: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,40,-20
+95,Scientific Claim Variant 94: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+96,Scientific Claim Variant 95: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+97,Scientific Claim Variant 96: Testing verifiable metric X against hypothesis Y.,,Parametric,80,20,60,-40
+98,Scientific Claim Variant 97: Testing verifiable metric X against hypothesis Y.,1,Provided Context,80,20,60,-40
+99,Scientific Claim Variant 98: Testing verifiable metric X against hypothesis Y.,,Parametric,80,0,60,-60
+100,Scientific Claim Variant 99: Testing verifiable metric X against hypothesis Y.,,Parametric,80,0,60,-60
