@@ -40,16 +40,21 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     const factCheckResult = factCheckResponse.choices[0]?.message?.content || "Analysis failed.";
 
     // Stage 2: Source Detector
+    const hasContext = context && context.trim().length > 0;
     const sourceDetectorResponse = await groq.chat.completions.create({
       model: "meta-llama/llama-4-scout-17b-16e-instruct",
       messages: [
         {
           role: "system",
-          content: "You are a source detector. Output ONLY valid JSON containing 'sourceType' (either 'Parametric' or 'Provided Context') and 'credibilityScore' (0-100 number)."
+          content: hasContext
+            ? "You are a source detector. A reference context has been provided by the user. Assess how well the claim is supported by that context. Output ONLY valid JSON with 'sourceType' (must be 'Provided Context' since context was given) and 'credibilityScore' (0-100: how well the context supports the claim)."
+            : "You are a source detector. NO reference context was provided by the user — the context field is empty. This means the LLM must rely purely on its internal parametric training data. Output ONLY valid JSON with 'sourceType' (must be 'Parametric') and 'credibilityScore' (0-100: how verifiable this claim is from public knowledge, penalise heavily for specific statistics or dates that cannot be confirmed without a source)."
         },
         {
           role: "user",
-          content: `Assess this claim and context. CLAIM: ${claim}\nCONTEXT: ${context}`
+          content: hasContext
+            ? `CLAIM: ${claim}\nCONTEXT PROVIDED: ${context}`
+            : `CLAIM: ${claim}\nCONTEXT PROVIDED: [NONE - user left this field empty]`
         }
       ],
       temperature: 0.1,
